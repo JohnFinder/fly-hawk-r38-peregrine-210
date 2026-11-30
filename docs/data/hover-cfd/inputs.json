@@ -1,0 +1,171 @@
+{
+  "name": "R38 Peregrine Powered VTOL Hover Downwash & Slipstream CFD",
+  "model": "R38 exterior reference",
+  "cases": [
+    {
+      "label": "Hover T=57.3N v=8.0m/s a=0 R60 (dx=58mm)",
+      "model": "R38 exterior reference",
+      "speedMps": 8.0,
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "densityKgM3": 1.15
+      },
+      "mode": "both",
+      "resolution": 60,
+      "backend": "auto",
+      "disks": [
+        {
+          "centerM": [
+            0.112,
+            -0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        },
+        {
+          "centerM": [
+            0.112,
+            0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        }
+      ]
+    },
+    {
+      "label": "Hover T=57.3N v=10.0m/s a=0 R88 (dx=40mm)",
+      "model": "R38 exterior reference",
+      "speedMps": 10.0,
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "densityKgM3": 1.15
+      },
+      "mode": "both",
+      "resolution": 88,
+      "backend": "auto",
+      "disks": [
+        {
+          "centerM": [
+            0.112,
+            -0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        },
+        {
+          "centerM": [
+            0.112,
+            0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        }
+      ]
+    },
+    {
+      "label": "Hover T=57.3N v=12.0m/s a=0 R88 (dx=40mm)",
+      "model": "R38 exterior reference",
+      "speedMps": 12.0,
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "densityKgM3": 1.15
+      },
+      "mode": "both",
+      "resolution": 88,
+      "backend": "auto",
+      "disks": [
+        {
+          "centerM": [
+            0.112,
+            -0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        },
+        {
+          "centerM": [
+            0.112,
+            0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        }
+      ]
+    },
+    {
+      "label": "MaxHover T=85.9N v=12.0m/s a=0 R88 (dx=40mm)",
+      "model": "R38 exterior reference",
+      "speedMps": 12.0,
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "densityKgM3": 1.15
+      },
+      "mode": "both",
+      "resolution": 88,
+      "backend": "auto",
+      "disks": [
+        {
+          "centerM": [
+            0.112,
+            -0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 42.95
+        },
+        {
+          "centerM": [
+            0.112,
+            0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 42.95
+        }
+      ]
+    },
+    {
+      "label": "HoverGust T=57.3N v=10.0m/s a=10deg R88 (dx=40mm)",
+      "model": "R38 exterior reference",
+      "speedMps": 10.0,
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 10.0,
+        "densityKgM3": 1.15
+      },
+      "mode": "both",
+      "resolution": 88,
+      "backend": "auto",
+      "disks": [
+        {
+          "centerM": [
+            0.112,
+            -0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        },
+        {
+          "centerM": [
+            0.112,
+            0.375,
+            0.0
+          ],
+          "diameterM": 0.3302,
+          "thrustN": 28.63
+        }
+      ]
+    }
+  ]
+}

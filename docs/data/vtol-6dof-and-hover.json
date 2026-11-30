@@ -1,0 +1,233 @@
+{
+  "aircraft": "R38",
+  "auwKg": 5.8396,
+  "propulsionStatic": {
+    "lowSocMaxPerRotorN": 44.341,
+    "lowSocMaxPerRotorW": 672.75,
+    "midSocMaxPerRotorN": 45.838,
+    "busA_lowSoc": 78,
+    "staticThrustPower": [
+      [
+        4.434,
+        22.28
+      ],
+      [
+        8.868,
+        62.14
+      ],
+      [
+        15.519,
+        142.26
+      ],
+      [
+        22.171,
+        241.17
+      ],
+      [
+        28.822,
+        355.6
+      ],
+      [
+        35.473,
+        483.53
+      ],
+      [
+        39.907,
+        575.62
+      ],
+      [
+        44.341,
+        672.75
+      ]
+    ]
+  },
+  "liveWsHoverCfd": {
+    "available": true,
+    "retention": 0.733,
+    "cases": [
+      {
+        "label": "Hover T=57.3N v=8.0m/s a=0 R60 (dx=58mm)",
+        "resolution": 60,
+        "speedMps": 8.0,
+        "pitchDeg": 0.0,
+        "t_gross_N": 57.26,
+        "d_off_N": 5.75,
+        "d_on_N": 18.025,
+        "delta_d_N": 12.276,
+        "retention_fraction": 0.7856,
+        "retention_pct": 78.56
+      },
+      {
+        "label": "Hover T=57.3N v=10.0m/s a=0 R88 (dx=40mm)",
+        "resolution": 88,
+        "speedMps": 10.0,
+        "pitchDeg": 0.0,
+        "t_gross_N": 57.26,
+        "d_off_N": 6.768,
+        "d_on_N": 21.98,
+        "delta_d_N": 15.212,
+        "retention_fraction": 0.7343,
+        "retention_pct": 73.43
+      },
+      {
+        "label": "Hover T=57.3N v=12.0m/s a=0 R88 (dx=40mm)",
+        "resolution": 88,
+        "speedMps": 12.0,
+        "pitchDeg": 0.0,
+        "t_gross_N": 57.26,
+        "d_off_N": 9.746,
+        "d_on_N": 25.032,
+        "delta_d_N": 15.287,
+        "retention_fraction": 0.733,
+        "retention_pct": 73.3
+      },
+      {
+        "label": "MaxHover T=85.9N v=12.0m/s a=0 R88 (dx=40mm)",
+        "resolution": 88,
+        "speedMps": 12.0,
+        "pitchDeg": 0.0,
+        "t_gross_N": 85.9,
+        "d_off_N": 9.746,
+        "d_on_N": 32.553,
+        "delta_d_N": 22.807,
+        "retention_fraction": 0.7345,
+        "retention_pct": 73.45
+      },
+      {
+        "label": "HoverGust T=57.3N v=10.0m/s a=10deg R88 (dx=40mm)",
+        "resolution": 88,
+        "speedMps": 10.0,
+        "pitchDeg": 10.0,
+        "t_gross_N": 57.26,
+        "d_off_N": 8.272,
+        "d_on_N": 23.236,
+        "delta_d_N": 14.964,
+        "retention_fraction": 0.7387,
+        "retention_pct": 73.87
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "still_air",
+      "label": "1. Nominal CG + Live ws CFD (Still Air)",
+      "massKg": 5.8396,
+      "cgCadM": [
+        0.25003,
+        -0.0,
+        0.00033
+      ],
+      "staticMarginPctMac": 10.0,
+      "installedFraction": 0.733,
+      "netStaticTW_LowSoc": 1.135,
+      "success": true,
+      "outcome": "mission_complete",
+      "vtolOverheadWh": 12.11,
+      "sixDofCoupledRangeKm": 257.88,
+      "cruiseSpeedMps": 22.29,
+      "cruisePowerW": 196.2,
+      "maxAltM": 8.28,
+      "finalFootContacts": 4,
+      "finalSpeedMps": 0.0,
+      "energyParityErrWh": 0.00023,
+      "tracePath": "trajectories/still_air.json"
+    },
+    {
+      "case": "headwind_gust",
+      "label": "2. Nominal CG + Live ws CFD (2m/s HW + 1m/s XW Gust)",
+      "massKg": 5.8396,
+      "cgCadM": [
+        0.25003,
+        -0.0,
+        0.00033
+      ],
+      "staticMarginPctMac": 10.0,
+      "installedFraction": 0.733,
+      "netStaticTW_LowSoc": 1.135,
+      "success": true,
+      "outcome": "mission_complete",
+      "vtolOverheadWh": 11.54,
+      "sixDofCoupledRangeKm": 234.6,
+      "cruiseSpeedMps": 20.29,
+      "cruisePowerW": 196.32,
+      "maxAltM": 8.27,
+      "finalFootContacts": 4,
+      "finalSpeedMps": 0.0001,
+      "energyParityErrWh": 0.00028,
+      "tracePath": "trajectories/headwind_gust.json"
+    },
+    {
+      "case": "gust_709_dense",
+      "label": "3. Nominal CG + Conservative 70.9% Gust (2m/s HW, rho=1.25)",
+      "massKg": 5.8396,
+      "cgCadM": [
+        0.25003,
+        -0.0,
+        0.00033
+      ],
+      "staticMarginPctMac": 10.0,
+      "installedFraction": 0.709,
+      "netStaticTW_LowSoc": 1.098,
+      "success": true,
+      "outcome": "mission_complete",
+      "vtolOverheadWh": 11.48,
+      "sixDofCoupledRangeKm": 232.19,
+      "cruiseSpeedMps": 19.38,
+      "cruisePowerW": 189.45,
+      "maxAltM": 8.29,
+      "finalFootContacts": 4,
+      "finalSpeedMps": 0.0002,
+      "energyParityErrWh": 0.00014,
+      "tracePath": "trajectories/gust_709_dense.json"
+    },
+    {
+      "case": "cg_fwd_minus10",
+      "label": "4. Forward CG Limit -10mm (2m/s HW)",
+      "massKg": 5.8396,
+      "cgCadM": [
+        0.24003,
+        -0.0,
+        0.00033
+      ],
+      "staticMarginPctMac": 13.45,
+      "installedFraction": 0.733,
+      "netStaticTW_LowSoc": 1.135,
+      "success": false,
+      "outcome": "return_to_hover_not_reached",
+      "vtolOverheadWh": null,
+      "sixDofCoupledRangeKm": null,
+      "cruiseSpeedMps": null,
+      "cruisePowerW": null,
+      "maxAltM": 8.36,
+      "finalFootContacts": 0,
+      "finalSpeedMps": 17.5316,
+      "energyParityErrWh": 6e-05,
+      "tracePath": "trajectories/cg_fwd_minus10.json"
+    },
+    {
+      "case": "cg_aft_plus12",
+      "label": "5. Aft CG Limit +12mm (2m/s HW)",
+      "massKg": 5.8396,
+      "cgCadM": [
+        0.26203,
+        -0.0,
+        0.00033
+      ],
+      "staticMarginPctMac": 5.87,
+      "installedFraction": 0.733,
+      "netStaticTW_LowSoc": 1.135,
+      "success": true,
+      "outcome": "mission_complete",
+      "vtolOverheadWh": 11.16,
+      "sixDofCoupledRangeKm": 248.15,
+      "cruiseSpeedMps": 20.45,
+      "cruisePowerW": 187.04,
+      "maxAltM": 8.22,
+      "finalFootContacts": 4,
+      "finalSpeedMps": 0.0001,
+      "energyParityErrWh": 0.00046,
+      "tracePath": "trajectories/cg_aft_plus12.json"
+    }
+  ],
+  "evidenceType": "Archived CFD and simulated flight dynamics. Physical bench and flight tests are pending."
+}

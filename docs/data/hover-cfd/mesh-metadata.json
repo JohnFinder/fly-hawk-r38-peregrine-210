@@ -1,0 +1,25 @@
+{
+  "sha256": "f8d618d0ca91d996c55c394ceca098353941b17f1f6f4c11b983663b41960f73",
+  "status": {
+    "name": "R38 exterior reference",
+    "format": "3MF",
+    "state": "ready",
+    "message": "Model loaded",
+    "sourceSha256": "f8d618d0ca91d996c55c394ceca098353941b17f1f6f4c11b983663b41960f73",
+    "meshSha256": "f181db19b817c558fa9c8b39614c0e085d81306b0240f23050fba811ad416d24",
+    "triangles": 127170,
+    "bounds": [
+      [
+        1.8000000000000004e-05,
+        -1.05,
+        -0.130498
+      ],
+      [
+        0.605977,
+        1.05,
+        0.1305
+      ]
+    ]
+  },
+  "note": "Checksums refer to solver inputs and normalized mesh, before STL distribution."
+}

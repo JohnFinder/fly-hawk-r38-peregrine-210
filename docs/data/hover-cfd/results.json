@@ -1,0 +1,2316 @@
+{
+  "apiVersion": "1.0",
+  "revision": "70de6948254f0920adbd2770b352d7b1e07d62ef8a79d4d83d4c013738627d21",
+  "fieldcraftVersion": "fieldcraft-cli 0.8.1",
+  "name": "R38 Peregrine Powered VTOL Hover Downwash & Slipstream CFD",
+  "createdAt": "2026-11-27T12:38:09.675934+00:00",
+  "outcome": "completed",
+  "includeFrames": false,
+  "models": {
+    "R38 exterior reference": {
+      "name": "R38 exterior reference",
+      "format": "3MF",
+      "state": "ready",
+      "message": "Model loaded",
+      "sourceSha256": "f8d618d0ca91d996c55c394ceca098353941b17f1f6f4c11b983663b41960f73",
+      "meshSha256": "f181db19b817c558fa9c8b39614c0e085d81306b0240f23050fba811ad416d24",
+      "triangles": 127170,
+      "bounds": [
+        [
+          1.8000000000000004e-05,
+          -1.05,
+          -0.130498
+        ],
+        [
+          0.605977,
+          1.05,
+          0.1305
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "index": 1,
+      "label": "Hover T=57.3N v=8.0m/s a=0 R60 (dx=58mm)",
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "yawDeg": 0,
+        "scale": 1,
+        "densityKgM3": 1.15,
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "settings": {
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mode": "both",
+        "resolution": 60,
+        "backend": "auto",
+        "speed": 8.0,
+        "density": 1.15,
+        "scale": 1,
+        "viscosityMultiplier": 1,
+        "disks": [
+          {
+            "center": [
+              0.112,
+              -0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          },
+          {
+            "center": [
+              0.112,
+              0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          }
+        ]
+      },
+      "checks": [],
+      "requestedChecks": {},
+      "state": "ready",
+      "variants": {
+        "off": {
+          "dragN": 5.749664581530552,
+          "liftN": 0.009137656566002296,
+          "sideN": -0.002612151915270784,
+          "dragAreaM2": 0.15624088536767805,
+          "liftToDrag": 0.0015892503704224546,
+          "dynamicPressurePa": 36.8,
+          "maxMach": 0.09310874754601017,
+          "maxDensityVariation": 0.00665736198425293,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 1.552348495926708,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.00665736198425293,
+              "density_max": 1.006657361984253,
+              "density_min": 0.9955719113349915,
+              "invalid": false,
+              "mach_max": 0.09310874754601017,
+              "mach_min": 0.0005258310441357686,
+              "step": 4178
+            },
+            "field_every_steps": 17,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6772567222908397e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0003389509657812,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6766101488777327e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.000339155978923,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.7073714755055e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0003474626556739,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.930646530865396e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.000357792054435,
+                "samples": 4178
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 64.70913694882226,
+                "name": "face0",
+                "peak_over_mean": 66.59122297899984,
+                "samples": 4178
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.005598187446594238,
+                "density_max": 1.0055981874465942,
+                "density_min": 0.995948314666748,
+                "invalid": false,
+                "mach_max": 0.09286523119211529,
+                "mach_min": 0.0005258310441357686,
+                "step": 522
+              },
+              {
+                "density_departure": 0.005304574966430664,
+                "density_max": 1.0053045749664307,
+                "density_min": 0.9955719113349915,
+                "invalid": false,
+                "mach_max": 0.09216646401636286,
+                "mach_min": 0.0005743477244406182,
+                "step": 1045
+              },
+              {
+                "density_departure": 0.006235480308532715,
+                "density_max": 1.0062354803085327,
+                "density_min": 0.9957225322723389,
+                "invalid": false,
+                "mach_max": 0.09285502657328423,
+                "mach_min": 0.0006914669035444409,
+                "step": 1567
+              },
+              {
+                "density_departure": 0.00665736198425293,
+                "density_max": 1.006657361984253,
+                "density_min": 0.9974966645240784,
+                "invalid": false,
+                "mach_max": 0.09310874754601017,
+                "mach_min": 0.0007310410209121278,
+                "step": 2089
+              },
+              {
+                "density_departure": 0.00640416145324707,
+                "density_max": 1.006404161453247,
+                "density_min": 0.9967012405395508,
+                "invalid": false,
+                "mach_max": 0.09151058068640194,
+                "mach_min": 0.0008510027131358344,
+                "step": 2611
+              },
+              {
+                "density_departure": 0.006050705909729004,
+                "density_max": 1.006050705909729,
+                "density_min": 0.9967608451843262,
+                "invalid": false,
+                "mach_max": 0.09272034291639954,
+                "mach_min": 0.0007809530375032961,
+                "step": 3134
+              },
+              {
+                "density_departure": 0.005945801734924316,
+                "density_max": 1.0059458017349243,
+                "density_min": 0.9966180324554443,
+                "invalid": false,
+                "mach_max": 0.0923583146707145,
+                "mach_min": 0.0007912092920519135,
+                "step": 3656
+              },
+              {
+                "density_departure": 0.006104230880737305,
+                "density_max": 1.0061042308807373,
+                "density_min": 0.9970273375511169,
+                "invalid": false,
+                "mach_max": 0.09245211016576109,
+                "mach_min": 0.000859399853442517,
+                "step": 4178
+              }
+            ],
+            "within_study_envelope": true
+          }
+        },
+        "on": {
+          "dragN": 18.025186198404302,
+          "liftN": -0.35331784447828496,
+          "sideN": -0.015269288092652284,
+          "dragAreaM2": 0.48981484234794304,
+          "liftToDrag": -0.01960134228791283,
+          "dynamicPressurePa": 36.8,
+          "maxMach": 0.2517795829087656,
+          "maxDensityVariation": 0.017050981521606445,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 2.0085619520395994,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.017050981521606445,
+              "density_max": 1.0170509815216064,
+              "density_min": 0.9894096255302429,
+              "invalid": false,
+              "mach_max": 0.2517795829087656,
+              "mach_min": 0.00017792334956618277,
+              "step": 4178
+            },
+            "field_every_steps": 17,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.5868894353923645e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0007374527375186,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.591457754615253e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0007385590810476,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 4.181062851543928e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.000690723611782,
+                "samples": 4178
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 4.328917127875804e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0006771434208255,
+                "samples": 4178
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 21.941840070692468,
+                "name": "face0",
+                "peak_over_mean": 22.583528918371176,
+                "samples": 4178
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.015273451805114746,
+                "density_max": 1.0152734518051147,
+                "density_min": 0.9904481768608093,
+                "invalid": false,
+                "mach_max": 0.2517795829087656,
+                "mach_min": 0.00017792334956618277,
+                "step": 522
+              },
+              {
+                "density_departure": 0.015370488166809082,
+                "density_max": 1.015370488166809,
+                "density_min": 0.9911187291145325,
+                "invalid": false,
+                "mach_max": 0.2483513189728166,
+                "mach_min": 0.00018980223461139738,
+                "step": 1045
+              },
+              {
+                "density_departure": 0.014865398406982422,
+                "density_max": 1.0148653984069824,
+                "density_min": 0.9894096255302429,
+                "invalid": false,
+                "mach_max": 0.2511096015679827,
+                "mach_min": 0.00043933448885258286,
+                "step": 1567
+              },
+              {
+                "density_departure": 0.01637136936187744,
+                "density_max": 1.0163713693618774,
+                "density_min": 0.9913544654846191,
+                "invalid": false,
+                "mach_max": 0.2512153399900836,
+                "mach_min": 0.00030390576614954597,
+                "step": 2089
+              },
+              {
+                "density_departure": 0.017050981521606445,
+                "density_max": 1.0170509815216064,
+                "density_min": 0.9929210543632507,
+                "invalid": false,
+                "mach_max": 0.24902001949967992,
+                "mach_min": 0.0004683110277752959,
+                "step": 2611
+              },
+              {
+                "density_departure": 0.015803098678588867,
+                "density_max": 1.0158030986785889,
+                "density_min": 0.9907999634742737,
+                "invalid": false,
+                "mach_max": 0.2511080605049263,
+                "mach_min": 0.0003844416103228643,
+                "step": 3134
+              },
+              {
+                "density_departure": 0.015053272247314453,
+                "density_max": 1.0150532722473145,
+                "density_min": 0.9907511472702026,
+                "invalid": false,
+                "mach_max": 0.24876832335032192,
+                "mach_min": 0.00028776563988034456,
+                "step": 3656
+              },
+              {
+                "density_departure": 0.014800190925598145,
+                "density_max": 1.0148001909255981,
+                "density_min": 0.9905712604522705,
+                "invalid": false,
+                "mach_max": 0.2506233996450965,
+                "mach_min": 0.0005518606922182551,
+                "step": 4178
+              }
+            ],
+            "within_study_envelope": false
+          }
+        }
+      },
+      "grid": {
+        "cells": [
+          94,
+          96,
+          42
+        ],
+        "spacingM": 0.035,
+        "steps": 4178,
+        "timeStepS": 0.000196875,
+        "viscosityMultiplier": 13.59611539560126,
+        "geometryBoundsM": [
+          [
+            1.8e-05,
+            -1.05,
+            -0.130498
+          ],
+          [
+            0.605977,
+            1.05,
+            0.1305
+          ]
+        ],
+        "domainBoundsM": [
+          [
+            -0.9100000000000001,
+            -1.6800000000000002,
+            -0.7350000000000001
+          ],
+          [
+            2.3800000000000003,
+            1.6800000000000002,
+            0.7350000000000001
+          ]
+        ]
+      },
+      "compute": {
+        "requested": "auto",
+        "selected": "gpu",
+        "reason": "GPU selected based on runtime projected from calibration (CPU 47.7 s, GPU 2.4 s).",
+        "fallback": null
+      },
+      "onMinusOff": {
+        "dragN": 12.27552161687375,
+        "liftN": -0.36245550104428725
+      },
+      "model": "R38 exterior reference"
+    },
+    {
+      "index": 2,
+      "label": "Hover T=57.3N v=10.0m/s a=0 R88 (dx=40mm)",
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "yawDeg": 0,
+        "scale": 1,
+        "densityKgM3": 1.15,
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "settings": {
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mode": "both",
+        "resolution": 88,
+        "backend": "auto",
+        "speed": 10.0,
+        "density": 1.15,
+        "scale": 1,
+        "viscosityMultiplier": 1,
+        "disks": [
+          {
+            "center": [
+              0.112,
+              -0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          },
+          {
+            "center": [
+              0.112,
+              0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          }
+        ]
+      },
+      "checks": [],
+      "requestedChecks": {},
+      "state": "ready",
+      "variants": {
+        "off": {
+          "dragN": 6.767901233126685,
+          "liftN": 0.20410475255871513,
+          "sideN": 0.000347524279542655,
+          "dragAreaM2": 0.11770263014133367,
+          "liftToDrag": 0.03015776169422929,
+          "dynamicPressurePa": 57.49999999999999,
+          "maxMach": 0.09508975290362374,
+          "maxDensityVariation": 0.006270766258239746,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 3.713771512033418,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.006270766258239746,
+              "density_max": 1.0062707662582397,
+              "density_min": 0.9953819513320923,
+              "invalid": false,
+              "mach_max": 0.09508975290362374,
+              "mach_min": 0.00011140633824216508,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6868767921308286e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0003657683302072,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6896008247832238e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0003662728604903,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.115313603174973e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0003401092050632,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.2162980867757725e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0003388761638827,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 105.29970033431599,
+                "name": "face0",
+                "peak_over_mean": 102.77085396503247,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.0053937435150146484,
+                "density_max": 1.0053937435150146,
+                "density_min": 0.9953819513320923,
+                "invalid": false,
+                "mach_max": 0.09508975290362374,
+                "mach_min": 0.00019373571947089787,
+                "step": 761
+              },
+              {
+                "density_departure": 0.005614161491394043,
+                "density_max": 1.005614161491394,
+                "density_min": 0.9967894554138184,
+                "invalid": false,
+                "mach_max": 0.09369768640955224,
+                "mach_min": 0.00016728580958175546,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.005749702453613281,
+                "density_max": 1.0057497024536133,
+                "density_min": 0.9970402121543884,
+                "invalid": false,
+                "mach_max": 0.0950643559292802,
+                "mach_min": 0.00011140633824216508,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.0050547122955322266,
+                "density_max": 1.0050547122955322,
+                "density_min": 0.9963915944099426,
+                "invalid": false,
+                "mach_max": 0.0936815438648578,
+                "mach_min": 0.0001791890233176046,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.0053310394287109375,
+                "density_max": 1.005331039428711,
+                "density_min": 0.9956867098808289,
+                "invalid": false,
+                "mach_max": 0.09272797184167676,
+                "mach_min": 0.00013613073647969175,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.006270766258239746,
+                "density_max": 1.0062707662582397,
+                "density_min": 0.9971600770950317,
+                "invalid": false,
+                "mach_max": 0.09365109266635935,
+                "mach_min": 0.00014326826285117656,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.006263136863708496,
+                "density_max": 1.0062631368637085,
+                "density_min": 0.9965479373931885,
+                "invalid": false,
+                "mach_max": 0.09405513736020693,
+                "mach_min": 0.00012512245627571418,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.005850315093994141,
+                "density_max": 1.0058503150939941,
+                "density_min": 0.9969372749328613,
+                "invalid": false,
+                "mach_max": 0.09323816413263251,
+                "mach_min": 0.00016169345651876897,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": true
+          }
+        },
+        "on": {
+          "dragN": 21.9803866692546,
+          "liftN": 0.22700972549540605,
+          "sideN": -0.003458139736347663,
+          "dragAreaM2": 0.38226759424790613,
+          "liftToDrag": 0.010327831303028867,
+          "dynamicPressurePa": 57.49999999999999,
+          "maxMach": 0.22319395871375158,
+          "maxDensityVariation": 0.02391219139099121,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 4.487751955166459,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.02391219139099121,
+              "density_max": 1.0239121913909912,
+              "density_min": 0.990057110786438,
+              "invalid": false,
+              "mach_max": 0.22319395871375158,
+              "mach_min": 0.00010325494663995544,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.457744544407195e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0005607013037363,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.4627299565845403e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0005608242527193,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.3173982899154613e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.000519990908138,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.450058912921053e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.00054612682974,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 34.981380597921266,
+                "name": "face0",
+                "peak_over_mean": 34.1449866976827,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.022201895713806152,
+                "density_max": 1.0222018957138062,
+                "density_min": 0.990057110786438,
+                "invalid": false,
+                "mach_max": 0.2219308065759284,
+                "mach_min": 0.0001326784679606246,
+                "step": 761
+              },
+              {
+                "density_departure": 0.02305305004119873,
+                "density_max": 1.0230530500411987,
+                "density_min": 0.991418719291687,
+                "invalid": false,
+                "mach_max": 0.22026964428082305,
+                "mach_min": 0.00012147328687148266,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.022810697555541992,
+                "density_max": 1.022810697555542,
+                "density_min": 0.990746021270752,
+                "invalid": false,
+                "mach_max": 0.22319395871375158,
+                "mach_min": 0.00011192105904540304,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.023102521896362305,
+                "density_max": 1.0231025218963623,
+                "density_min": 0.9912381172180176,
+                "invalid": false,
+                "mach_max": 0.22220949280949306,
+                "mach_min": 0.00013289246951274773,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.02257990837097168,
+                "density_max": 1.0225799083709717,
+                "density_min": 0.9909977912902832,
+                "invalid": false,
+                "mach_max": 0.2206439237985385,
+                "mach_min": 0.00010760223365163269,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.02391219139099121,
+                "density_max": 1.0239121913909912,
+                "density_min": 0.9912362098693848,
+                "invalid": false,
+                "mach_max": 0.22279671280080607,
+                "mach_min": 0.0001317852648424201,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.02286386489868164,
+                "density_max": 1.0228638648986816,
+                "density_min": 0.9910546541213989,
+                "invalid": false,
+                "mach_max": 0.22114893031123037,
+                "mach_min": 0.00010325494663995544,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.023776888847351074,
+                "density_max": 1.023776888847351,
+                "density_min": 0.9916578531265259,
+                "invalid": false,
+                "mach_max": 0.2221208365240324,
+                "mach_min": 0.00013843577400538372,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": false
+          }
+        }
+      },
+      "grid": {
+        "cells": [
+          137,
+          142,
+          62
+        ],
+        "spacingM": 0.023863636363636365,
+        "steps": 6089,
+        "timeStepS": 0.00010738636363636365,
+        "viscosityMultiplier": 11.587598348523798,
+        "geometryBoundsM": [
+          [
+            1.8e-05,
+            -1.05,
+            -0.130498
+          ],
+          [
+            0.605977,
+            1.05,
+            0.1305
+          ]
+        ],
+        "domainBoundsM": [
+          [
+            -0.8829545454545455,
+            -1.6943181818181818,
+            -0.7397727272727272
+          ],
+          [
+            2.3863636363636367,
+            1.6943181818181818,
+            0.7397727272727272
+          ]
+        ]
+      },
+      "compute": {
+        "requested": "auto",
+        "selected": "gpu",
+        "reason": "GPU selected based on runtime projected from calibration (CPU 223.1 s, GPU 6.7 s).",
+        "fallback": null
+      },
+      "onMinusOff": {
+        "dragN": 15.212485436127913,
+        "liftN": 0.022904972936690915
+      },
+      "model": "R38 exterior reference"
+    },
+    {
+      "index": 3,
+      "label": "Hover T=57.3N v=12.0m/s a=0 R88 (dx=40mm)",
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "yawDeg": 0,
+        "scale": 1,
+        "densityKgM3": 1.15,
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "settings": {
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mode": "both",
+        "resolution": 88,
+        "backend": "auto",
+        "speed": 12.0,
+        "density": 1.15,
+        "scale": 1,
+        "viscosityMultiplier": 1,
+        "disks": [
+          {
+            "center": [
+              0.112,
+              -0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          },
+          {
+            "center": [
+              0.112,
+              0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          }
+        ]
+      },
+      "checks": [],
+      "requestedChecks": {},
+      "state": "ready",
+      "variants": {
+        "off": {
+          "dragN": 9.745777775702425,
+          "liftN": 0.2939108436845497,
+          "sideN": 0.0005004349625414222,
+          "dragAreaM2": 0.11770263014133364,
+          "liftToDrag": 0.03015776169422929,
+          "dynamicPressurePa": 82.8,
+          "maxMach": 0.09508975290362374,
+          "maxDensityVariation": 0.006270766258239746,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 3.7244487169664353,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.006270766258239746,
+              "density_max": 1.0062707662582397,
+              "density_min": 0.9953819513320923,
+              "invalid": false,
+              "mach_max": 0.09508975290362374,
+              "mach_min": 0.00011140633824216508,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6868767921281825e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0003657683302078,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.689600824783235e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0003662728604943,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.115313603188115e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0003401092050648,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.216298086774234e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0003388761638852,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 105.29970033431579,
+                "name": "face0",
+                "peak_over_mean": 102.77085396503226,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.0053937435150146484,
+                "density_max": 1.0053937435150146,
+                "density_min": 0.9953819513320923,
+                "invalid": false,
+                "mach_max": 0.09508975290362374,
+                "mach_min": 0.00019373571947089787,
+                "step": 761
+              },
+              {
+                "density_departure": 0.005614161491394043,
+                "density_max": 1.005614161491394,
+                "density_min": 0.9967894554138184,
+                "invalid": false,
+                "mach_max": 0.09369768640955224,
+                "mach_min": 0.00016728580958175546,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.005749702453613281,
+                "density_max": 1.0057497024536133,
+                "density_min": 0.9970402121543884,
+                "invalid": false,
+                "mach_max": 0.0950643559292802,
+                "mach_min": 0.00011140633824216508,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.0050547122955322266,
+                "density_max": 1.0050547122955322,
+                "density_min": 0.9963915944099426,
+                "invalid": false,
+                "mach_max": 0.0936815438648578,
+                "mach_min": 0.0001791890233176046,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.0053310394287109375,
+                "density_max": 1.005331039428711,
+                "density_min": 0.9956867098808289,
+                "invalid": false,
+                "mach_max": 0.09272797184167676,
+                "mach_min": 0.00013613073647969175,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.006270766258239746,
+                "density_max": 1.0062707662582397,
+                "density_min": 0.9971600770950317,
+                "invalid": false,
+                "mach_max": 0.09365109266635935,
+                "mach_min": 0.00014326826285117656,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.006263136863708496,
+                "density_max": 1.0062631368637085,
+                "density_min": 0.9965479373931885,
+                "invalid": false,
+                "mach_max": 0.09405513736020693,
+                "mach_min": 0.00012512245627571418,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.005850315093994141,
+                "density_max": 1.0058503150939941,
+                "density_min": 0.9969372749328613,
+                "invalid": false,
+                "mach_max": 0.09323816413263251,
+                "mach_min": 0.00016169345651876897,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": true
+          }
+        },
+        "on": {
+          "dragN": 25.032431714186067,
+          "liftN": 0.353890591933908,
+          "sideN": -0.003438805284062552,
+          "dragAreaM2": 0.3023240545191554,
+          "liftToDrag": 0.014137283823423176,
+          "dynamicPressurePa": 82.8,
+          "maxMach": 0.19205080872719785,
+          "maxDensityVariation": 0.018707990646362305,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 4.525331700220704,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.018707990646362305,
+              "density_max": 1.0187079906463623,
+              "density_min": 0.9920588135719299,
+              "invalid": false,
+              "mach_max": 0.19205080872719785,
+              "mach_min": 0.00010247491277699258,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.301027833091101e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0004350892463993,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.306330858850723e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.000435328166864,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.266862768386693e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0004452749697634,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.3994991887950355e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0004549607031181,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 43.91541118271212,
+                "name": "face0",
+                "peak_over_mean": 42.86398444963109,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.017316341400146484,
+                "density_max": 1.0173163414001465,
+                "density_min": 0.9920588135719299,
+                "invalid": false,
+                "mach_max": 0.19097833343722592,
+                "mach_min": 0.0001382587772557924,
+                "step": 761
+              },
+              {
+                "density_departure": 0.018174409866333008,
+                "density_max": 1.018174409866333,
+                "density_min": 0.9933520555496216,
+                "invalid": false,
+                "mach_max": 0.18961958235735998,
+                "mach_min": 0.00012048984149489325,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.017799735069274902,
+                "density_max": 1.017799735069275,
+                "density_min": 0.9928022027015686,
+                "invalid": false,
+                "mach_max": 0.19205080872719785,
+                "mach_min": 0.00010280551586958841,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.01792144775390625,
+                "density_max": 1.0179214477539062,
+                "density_min": 0.9930651187896729,
+                "invalid": false,
+                "mach_max": 0.19154478851142243,
+                "mach_min": 0.00013782818641437154,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.01722848415374756,
+                "density_max": 1.0172284841537476,
+                "density_min": 0.9927725791931152,
+                "invalid": false,
+                "mach_max": 0.1895061539426684,
+                "mach_min": 0.00011434923603792014,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.018707990646362305,
+                "density_max": 1.0187079906463623,
+                "density_min": 0.9931631088256836,
+                "invalid": false,
+                "mach_max": 0.19161352546680788,
+                "mach_min": 0.00013088830310189982,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.01797938346862793,
+                "density_max": 1.017979383468628,
+                "density_min": 0.9930046200752258,
+                "invalid": false,
+                "mach_max": 0.1908522205078184,
+                "mach_min": 0.00010247491277699258,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.018681049346923828,
+                "density_max": 1.0186810493469238,
+                "density_min": 0.9937431216239929,
+                "invalid": false,
+                "mach_max": 0.19109646215756673,
+                "mach_min": 0.00014257716681478832,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": true
+          }
+        }
+      },
+      "grid": {
+        "cells": [
+          137,
+          142,
+          62
+        ],
+        "spacingM": 0.023863636363636365,
+        "steps": 6089,
+        "timeStepS": 8.948863636363637e-05,
+        "viscosityMultiplier": 13.905118018228558,
+        "geometryBoundsM": [
+          [
+            1.8e-05,
+            -1.05,
+            -0.130498
+          ],
+          [
+            0.605977,
+            1.05,
+            0.1305
+          ]
+        ],
+        "domainBoundsM": [
+          [
+            -0.8829545454545455,
+            -1.6943181818181818,
+            -0.7397727272727272
+          ],
+          [
+            2.3863636363636367,
+            1.6943181818181818,
+            0.7397727272727272
+          ]
+        ]
+      },
+      "compute": {
+        "requested": "auto",
+        "selected": "gpu",
+        "reason": "GPU selected based on runtime projected from calibration (CPU 223.1 s, GPU 6.7 s).",
+        "fallback": null
+      },
+      "onMinusOff": {
+        "dragN": 15.286653938483642,
+        "liftN": 0.059979748249358256
+      },
+      "model": "R38 exterior reference"
+    },
+    {
+      "index": 4,
+      "label": "MaxHover T=85.9N v=12.0m/s a=0 R88 (dx=40mm)",
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 0.0,
+        "yawDeg": 0,
+        "scale": 1,
+        "densityKgM3": 1.15,
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "settings": {
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mode": "both",
+        "resolution": 88,
+        "backend": "auto",
+        "speed": 12.0,
+        "density": 1.15,
+        "scale": 1,
+        "viscosityMultiplier": 1,
+        "disks": [
+          {
+            "center": [
+              0.112,
+              -0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 42.95
+          },
+          {
+            "center": [
+              0.112,
+              0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 42.95
+          }
+        ]
+      },
+      "checks": [],
+      "requestedChecks": {},
+      "state": "ready",
+      "variants": {
+        "off": {
+          "dragN": 9.745777775702425,
+          "liftN": 0.2939108436845497,
+          "sideN": 0.0005004349625414222,
+          "dragAreaM2": 0.11770263014133364,
+          "liftToDrag": 0.03015776169422929,
+          "dynamicPressurePa": 82.8,
+          "maxMach": 0.09508975290362374,
+          "maxDensityVariation": 0.006270766258239746,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 3.7334394368808717,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.006270766258239746,
+              "density_max": 1.0062707662582397,
+              "density_min": 0.9953819513320923,
+              "invalid": false,
+              "mach_max": 0.09508975290362374,
+              "mach_min": 0.00011140633824216508,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.6868767921281825e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0003657683302078,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.689600824783235e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0003662728604943,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.115313603188115e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0003401092050648,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.216298086774234e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0003388761638852,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 105.29970033431579,
+                "name": "face0",
+                "peak_over_mean": 102.77085396503226,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.0053937435150146484,
+                "density_max": 1.0053937435150146,
+                "density_min": 0.9953819513320923,
+                "invalid": false,
+                "mach_max": 0.09508975290362374,
+                "mach_min": 0.00019373571947089787,
+                "step": 761
+              },
+              {
+                "density_departure": 0.005614161491394043,
+                "density_max": 1.005614161491394,
+                "density_min": 0.9967894554138184,
+                "invalid": false,
+                "mach_max": 0.09369768640955224,
+                "mach_min": 0.00016728580958175546,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.005749702453613281,
+                "density_max": 1.0057497024536133,
+                "density_min": 0.9970402121543884,
+                "invalid": false,
+                "mach_max": 0.0950643559292802,
+                "mach_min": 0.00011140633824216508,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.0050547122955322266,
+                "density_max": 1.0050547122955322,
+                "density_min": 0.9963915944099426,
+                "invalid": false,
+                "mach_max": 0.0936815438648578,
+                "mach_min": 0.0001791890233176046,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.0053310394287109375,
+                "density_max": 1.005331039428711,
+                "density_min": 0.9956867098808289,
+                "invalid": false,
+                "mach_max": 0.09272797184167676,
+                "mach_min": 0.00013613073647969175,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.006270766258239746,
+                "density_max": 1.0062707662582397,
+                "density_min": 0.9971600770950317,
+                "invalid": false,
+                "mach_max": 0.09365109266635935,
+                "mach_min": 0.00014326826285117656,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.006263136863708496,
+                "density_max": 1.0062631368637085,
+                "density_min": 0.9965479373931885,
+                "invalid": false,
+                "mach_max": 0.09405513736020693,
+                "mach_min": 0.00012512245627571418,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.005850315093994141,
+                "density_max": 1.0058503150939941,
+                "density_min": 0.9969372749328613,
+                "invalid": false,
+                "mach_max": 0.09323816413263251,
+                "mach_min": 0.00016169345651876897,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": true
+          }
+        },
+        "on": {
+          "dragN": 32.55314280921054,
+          "liftN": 0.3226761368049853,
+          "sideN": -0.005199750204774767,
+          "dragAreaM2": 0.3931538986619631,
+          "liftToDrag": 0.00991228830642084,
+          "dynamicPressurePa": 82.8,
+          "maxMach": 0.22708830992339296,
+          "maxDensityVariation": 0.0246201753616333,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 4.584186895983294,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.0246201753616333,
+              "density_max": 1.0246201753616333,
+              "density_min": 0.9897909164428711,
+              "invalid": false,
+              "mach_max": 0.22708830992339296,
+              "mach_min": 0.00010399805183903165,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.478165014625307e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0005829912153676,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.4832229839256844e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0005830639598015,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.3136438654817096e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0005328184566804,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 3.453052038782208e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.000560679933895,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 34.036721106114165,
+                "name": "face0",
+                "peak_over_mean": 33.22306454988602,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.022860169410705566,
+                "density_max": 1.0228601694107056,
+                "density_min": 0.9897909164428711,
+                "invalid": false,
+                "mach_max": 0.22580954594075112,
+                "mach_min": 0.00013245040613215362,
+                "step": 761
+              },
+              {
+                "density_departure": 0.023706793785095215,
+                "density_max": 1.0237067937850952,
+                "density_min": 0.9911452531814575,
+                "invalid": false,
+                "mach_max": 0.22410727370671493,
+                "mach_min": 0.00012207009190652045,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.023468852043151855,
+                "density_max": 1.0234688520431519,
+                "density_min": 0.9904585480690002,
+                "invalid": false,
+                "mach_max": 0.22708830992339296,
+                "mach_min": 0.00011317954276755771,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.023789286613464355,
+                "density_max": 1.0237892866134644,
+                "density_min": 0.9909874796867371,
+                "invalid": false,
+                "mach_max": 0.22602623708068698,
+                "mach_min": 0.00013279955466612397,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.023306846618652344,
+                "density_max": 1.0233068466186523,
+                "density_min": 0.9907631874084473,
+                "invalid": false,
+                "mach_max": 0.22456845147600926,
+                "mach_min": 0.00010722376521465106,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.0246201753616333,
+                "density_max": 1.0246201753616333,
+                "density_min": 0.9909868836402893,
+                "invalid": false,
+                "mach_max": 0.22669875470293027,
+                "mach_min": 0.00013237269547285724,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.02353060245513916,
+                "density_max": 1.0235306024551392,
+                "density_min": 0.9907708764076233,
+                "invalid": false,
+                "mach_max": 0.2249997198425387,
+                "mach_min": 0.00010399805183903165,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.024456501007080078,
+                "density_max": 1.02445650100708,
+                "density_min": 0.9913729429244995,
+                "invalid": false,
+                "mach_max": 0.22603606702514797,
+                "mach_min": 0.00013824774902775714,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": false
+          }
+        }
+      },
+      "grid": {
+        "cells": [
+          137,
+          142,
+          62
+        ],
+        "spacingM": 0.023863636363636365,
+        "steps": 6089,
+        "timeStepS": 8.948863636363637e-05,
+        "viscosityMultiplier": 13.905118018228558,
+        "geometryBoundsM": [
+          [
+            1.8e-05,
+            -1.05,
+            -0.130498
+          ],
+          [
+            0.605977,
+            1.05,
+            0.1305
+          ]
+        ],
+        "domainBoundsM": [
+          [
+            -0.8829545454545455,
+            -1.6943181818181818,
+            -0.7397727272727272
+          ],
+          [
+            2.3863636363636367,
+            1.6943181818181818,
+            0.7397727272727272
+          ]
+        ]
+      },
+      "compute": {
+        "requested": "auto",
+        "selected": "gpu",
+        "reason": "GPU selected based on runtime projected from calibration (CPU 223.1 s, GPU 6.7 s).",
+        "fallback": null
+      },
+      "onMinusOff": {
+        "dragN": 22.807365033508116,
+        "liftN": 0.028765293120435576
+      },
+      "model": "R38 exterior reference"
+    },
+    {
+      "index": 5,
+      "label": "HoverGust T=57.3N v=10.0m/s a=10deg R88 (dx=40mm)",
+      "flow": {
+        "axis": "+X",
+        "pitchDeg": 10.0,
+        "yawDeg": 0,
+        "scale": 1,
+        "densityKgM3": 1.15,
+        "basis": [
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.17364817766693033,
+            0.0,
+            0.984807753012208
+          ]
+        ]
+      },
+      "settings": {
+        "basis": [
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.17364817766693033,
+            0.0,
+            0.984807753012208
+          ]
+        ],
+        "mode": "both",
+        "resolution": 88,
+        "backend": "auto",
+        "speed": 10.0,
+        "density": 1.15,
+        "scale": 1,
+        "viscosityMultiplier": 1,
+        "disks": [
+          {
+            "center": [
+              0.112,
+              -0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          },
+          {
+            "center": [
+              0.112,
+              0.375,
+              0.0
+            ],
+            "diameter": 0.3302,
+            "thrust": 28.63
+          }
+        ]
+      },
+      "checks": [],
+      "requestedChecks": {},
+      "state": "ready",
+      "variants": {
+        "off": {
+          "dragN": 8.272211448002931,
+          "liftN": 4.586762410171309,
+          "sideN": -0.005778651163895925,
+          "dragAreaM2": 0.14386454692179013,
+          "liftToDrag": 0.5544783809024417,
+          "dynamicPressurePa": 57.49999999999999,
+          "maxMach": 0.10279115838277263,
+          "maxDensityVariation": 0.006657123565673828,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 3.7325932499952614,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.006657123565673828,
+              "density_max": 1.0066571235656738,
+              "density_min": 0.9949966669082642,
+              "invalid": false,
+              "mach_max": 0.10279115838277263,
+              "mach_min": 0.00010417292163085816,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.4686694333549325e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0003793568685455,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.472643798839524e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.000380006253566,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 6.997741445805094e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.0006597820748417,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 7.089228798997369e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0006284164580348,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 81.10317582857147,
+                "name": "face0",
+                "peak_over_mean": 79.40980443271869,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.005184292793273926,
+                "density_max": 1.005184292793274,
+                "density_min": 0.9949966669082642,
+                "invalid": false,
+                "mach_max": 0.10279115838277263,
+                "mach_min": 0.00013048485475283743,
+                "step": 761
+              },
+              {
+                "density_departure": 0.005963325500488281,
+                "density_max": 1.0059633255004883,
+                "density_min": 0.9961488842964172,
+                "invalid": false,
+                "mach_max": 0.09987960153265625,
+                "mach_min": 0.00016653269960756396,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.006539821624755859,
+                "density_max": 1.0065398216247559,
+                "density_min": 0.9964723587036133,
+                "invalid": false,
+                "mach_max": 0.10055728272958084,
+                "mach_min": 0.00010417292163085816,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.005939006805419922,
+                "density_max": 1.00593900680542,
+                "density_min": 0.9955347180366516,
+                "invalid": false,
+                "mach_max": 0.09794495337210603,
+                "mach_min": 0.00015245927931421618,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.005821108818054199,
+                "density_max": 1.0058211088180542,
+                "density_min": 0.9955222606658936,
+                "invalid": false,
+                "mach_max": 0.09719884217758838,
+                "mach_min": 0.0001458232479485847,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.005865216255187988,
+                "density_max": 1.005865216255188,
+                "density_min": 0.9958719611167908,
+                "invalid": false,
+                "mach_max": 0.09828010928068717,
+                "mach_min": 0.00014381695238629662,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.006657123565673828,
+                "density_max": 1.0066571235656738,
+                "density_min": 0.9958764314651489,
+                "invalid": false,
+                "mach_max": 0.09849630580410654,
+                "mach_min": 0.00012234283477086707,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.006127715110778809,
+                "density_max": 1.0061277151107788,
+                "density_min": 0.9964728951454163,
+                "invalid": false,
+                "mach_max": 0.09731511610278964,
+                "mach_min": 0.00015691690330884024,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": true
+          }
+        },
+        "on": {
+          "dragN": 23.235859519807512,
+          "liftN": 10.325489887555273,
+          "sideN": -0.005094834667881802,
+          "dragAreaM2": 0.4041019046923046,
+          "liftToDrag": 0.4443773590020745,
+          "dynamicPressurePa": 57.49999999999999,
+          "maxMach": 0.2295808957862154,
+          "maxDensityVariation": 0.02190852165222168,
+          "backend": "gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition, in-place streaming",
+          "solveSeconds": 4.556977026164532,
+          "validity": {
+            "density_reference": "material density (lattice density 1); intended pressure gradients are not subtracted",
+            "extrema": {
+              "density_departure": 0.02190852165222168,
+              "density_max": 1.0219085216522217,
+              "density_min": 0.9868271350860596,
+              "invalid": false,
+              "mach_max": 0.2295808957862154,
+              "mach_min": 6.324612956445691e-05,
+              "step": 6089
+            },
+            "field_every_steps": 24,
+            "field_reads": "output frames, steady-monitor samples and the final field, read anyway; none added",
+            "force_every_steps": 1,
+            "forces": [
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_min",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": null,
+                "name": "x_max",
+                "peak_over_mean": null,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.375544116460886e-05,
+                "name": "y_min",
+                "peak_over_mean": 1.0004765037603471,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 2.3769102797608766e-05,
+                "name": "y_max",
+                "peak_over_mean": 1.0004769316017037,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 7.006211679621163e-05,
+                "name": "z_min",
+                "peak_over_mean": 1.000607605256271,
+                "samples": 6089
+              },
+              {
+                "body": null,
+                "largest_jump_over_mean": 7.077070610602493e-05,
+                "name": "z_max",
+                "peak_over_mean": 1.0007357498967255,
+                "samples": 6089
+              },
+              {
+                "body": "Airframe",
+                "largest_jump_over_mean": 33.014642608457066,
+                "name": "face0",
+                "peak_over_mean": 32.32866109208906,
+                "samples": 6089
+              }
+            ],
+            "invalid_field_samples": 0,
+            "max_field_sample_bytes": 14448,
+            "max_field_samples": 258,
+            "samples": [
+              {
+                "density_departure": 0.0,
+                "density_max": 1.0,
+                "density_min": 1.0,
+                "invalid": false,
+                "mach_max": 0.07794228943774767,
+                "mach_min": 0.07794228943774767,
+                "step": 0
+              },
+              {
+                "density_departure": 0.02103447914123535,
+                "density_max": 1.0210344791412354,
+                "density_min": 0.9868271350860596,
+                "invalid": false,
+                "mach_max": 0.22951465595777412,
+                "mach_min": 0.0001916029544552007,
+                "step": 761
+              },
+              {
+                "density_departure": 0.02103888988494873,
+                "density_max": 1.0210388898849487,
+                "density_min": 0.9888824820518494,
+                "invalid": false,
+                "mach_max": 0.22616684596683617,
+                "mach_min": 8.72629522296351e-05,
+                "step": 1522
+              },
+              {
+                "density_departure": 0.021277546882629395,
+                "density_max": 1.0212775468826294,
+                "density_min": 0.987981379032135,
+                "invalid": false,
+                "mach_max": 0.2295808957862154,
+                "mach_min": 8.837226208554517e-05,
+                "step": 2283
+              },
+              {
+                "density_departure": 0.020912528038024902,
+                "density_max": 1.020912528038025,
+                "density_min": 0.9875214695930481,
+                "invalid": false,
+                "mach_max": 0.22808513705162972,
+                "mach_min": 0.00011323695945593808,
+                "step": 3045
+              },
+              {
+                "density_departure": 0.021036624908447266,
+                "density_max": 1.0210366249084473,
+                "density_min": 0.987305760383606,
+                "invalid": false,
+                "mach_max": 0.2276574981207953,
+                "mach_min": 8.948358292386507e-05,
+                "step": 3806
+              },
+              {
+                "density_departure": 0.02190852165222168,
+                "density_max": 1.0219085216522217,
+                "density_min": 0.9875831007957458,
+                "invalid": false,
+                "mach_max": 0.22931070848799043,
+                "mach_min": 8.360114315116703e-05,
+                "step": 4567
+              },
+              {
+                "density_departure": 0.020226120948791504,
+                "density_max": 1.0202261209487915,
+                "density_min": 0.9880022406578064,
+                "invalid": false,
+                "mach_max": 0.22739735252675458,
+                "mach_min": 6.324612956445691e-05,
+                "step": 5328
+              },
+              {
+                "density_departure": 0.021410584449768066,
+                "density_max": 1.021410584449768,
+                "density_min": 0.9885103106498718,
+                "invalid": false,
+                "mach_max": 0.2280891839055673,
+                "mach_min": 0.00010250316377821552,
+                "step": 6089
+              }
+            ],
+            "within_study_envelope": false
+          }
+        }
+      },
+      "grid": {
+        "cells": [
+          137,
+          142,
+          62
+        ],
+        "spacingM": 0.023863636363636365,
+        "steps": 6089,
+        "timeStepS": 0.00010738636363636365,
+        "viscosityMultiplier": 11.587598348523798,
+        "geometryBoundsM": [
+          [
+            -0.0002143,
+            -1.05,
+            -0.2254111
+          ],
+          [
+            0.6146566,
+            1.05,
+            0.0508062
+          ]
+        ],
+        "domainBoundsM": [
+          [
+            -0.8829545454545455,
+            -1.6943181818181818,
+            -0.8352272727272727
+          ],
+          [
+            2.3863636363636367,
+            1.6943181818181818,
+            0.6443181818181818
+          ]
+        ]
+      },
+      "compute": {
+        "requested": "auto",
+        "selected": "gpu",
+        "reason": "GPU selected based on runtime projected from calibration (CPU 223.1 s, GPU 6.7 s).",
+        "fallback": null
+      },
+      "onMinusOff": {
+        "dragN": 14.963648071804581,
+        "liftN": 5.738727477383964
+      },
+      "model": "R38 exterior reference"
+    }
+  ],
+  "totalCases": 5,
+  "verification": {
+    "status": "not_requested",
+    "requested": 0,
+    "passed": 0,
+    "evaluated": 0
+  }
+}

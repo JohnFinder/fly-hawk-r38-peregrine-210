@@ -1,0 +1,1480 @@
+{
+  "aircraft": "Fly Hawk R38 Peregrine-210 VTOL",
+  "slicer": "OrcaSlicer 2.5.2 (100% Zero-Carbon: asa-lw / pa6-cf / pps-cf / tpu-95a)",
+  "carbonFiberTubesUsedG": 0.0,
+  "battery": {
+    "configuration": "10S4P Molicel INR-21700-M65A (40 cells, 2-layer flat)",
+    "nominalVoltageV": 36.0,
+    "maxChargeVoltageV": 42.0,
+    "capacityAh": 26.0,
+    "nominalEnergyMinWh": 920.0,
+    "nominalEnergyTypicalWh": 936.0,
+    "packMassG": 3210.0
+  },
+  "massBreakdownG": {
+    "fdmPrintedNetG": 1248.81,
+    "fdmByMaterialG": {
+      "asa-lw": 607.39,
+      "pa6-cf": 169.74,
+      "pps-cf": 433.44,
+      "tpu-95a": 38.26
+    },
+    "fdmRemovableSupportG": 71.22,
+    "clearResinWindshieldG": 14.23,
+    "cfrpPultrudedTubesG": 0.0,
+    "propulsionSystemG": 874.0,
+    "avionicsServosLoomsG": 365.0,
+    "fastenersAdhesiveTrimG": 127.6,
+    "batteryPackG": 3210.0,
+    "dryAirframeAndSystemsG": 2629.64,
+    "allUpWeightG": 5839.64,
+    "allUpWeightKg": 5.8396
+  },
+  "cgAndInertia": {
+    "asBuiltCgCadM": [
+      0.2576,
+      -0.0,
+      0.00033
+    ],
+    "asBuiltStaticMarginPctMac": 7.39,
+    "batteryRailSlideAppliedMm": -13.77,
+    "neededSlideFor10PctMacMm": -13.77,
+    "withinRailTravel": true,
+    "trimmedCgCadM": [
+      0.25003,
+      -0.0,
+      0.00033
+    ],
+    "trimmedStaticMarginPctMac": 10.0,
+    "aeroCenterCadM": [
+      0.27905,
+      0.0,
+      0.0
+    ],
+    "macM": 0.29018,
+    "inertiaCadKgM2": [
+      [
+        0.344692,
+        5e-06,
+        -0.001634
+      ],
+      [
+        5e-06,
+        0.059801,
+        -0.0
+      ],
+      [
+        -0.001634,
+        -0.0,
+        0.399614
+      ]
+    ]
+  },
+  "slicedFdmParts": [
+    {
+      "id": "fuse_sec1",
+      "label": "Centerbody Main Shell Sec 1 (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        114.29,
+        -0.0,
+        -8.68
+      ],
+      "cad_size_mm": [
+        196.7,
+        284.0,
+        100.2
+      ],
+      "print_dims_mm": [
+        100.2,
+        284.0,
+        196.7
+      ],
+      "stl_sha256": "9ef5f2d4eab8c5341c2fcb6c6182b4a0d0d8dfc6e0c7f4c13dac4dada7cfac68",
+      "status": "sliced",
+      "each_model_g": 43.501,
+      "each_support_g": 0.0,
+      "total_model_g": 43.501,
+      "total_support_g": 0.0,
+      "print_time_s": 13183.3,
+      "gcode_sha256": "f5247498f75cea2c617d144172eead43db95bf81d408c7f34215794c1d34aeda"
+    },
+    {
+      "id": "fuse_sec2",
+      "label": "Centerbody Main Shell Sec 2 (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        293.35,
+        0.12,
+        -13.79
+      ],
+      "cad_size_mm": [
+        190.0,
+        284.0,
+        94.1
+      ],
+      "print_dims_mm": [
+        94.1,
+        284.0,
+        190.0
+      ],
+      "stl_sha256": "cf5fef4056c2677d7c6e8250c8059e9dc9f0fd526841421f180ba9b4c02aee10",
+      "status": "sliced",
+      "each_model_g": 47.618,
+      "each_support_g": 0.0,
+      "total_model_g": 47.618,
+      "total_support_g": 0.0,
+      "print_time_s": 15125.6,
+      "gcode_sha256": "09ee06105eade10637dc2ca49aea79a6e15901a8ca5c4c7b76a9b38f38800348"
+    },
+    {
+      "id": "fuse_sec3",
+      "label": "Centerbody Main Shell Sec 3 (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        460.52,
+        -0.56,
+        -8.53
+      ],
+      "cad_size_mm": [
+        185.0,
+        284.0,
+        62.4
+      ],
+      "print_dims_mm": [
+        62.4,
+        284.0,
+        185.0
+      ],
+      "stl_sha256": "c3c3c874469ea1dbff0f3429068fbea11918e9abe329aac6a2a3cf86e17fd0fb",
+      "status": "sliced",
+      "each_model_g": 35.175,
+      "each_support_g": 0.0,
+      "total_model_g": 35.175,
+      "total_support_g": 0.0,
+      "print_time_s": 13082.7,
+      "gcode_sha256": "f0de7e106881d426bb5d87ae473edbce24518ba90e076f5d45614a84c3588e64"
+    },
+    {
+      "id": "hatch_front",
+      "label": "R25 Ventilated Front Hatch (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "hatch",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        95.34,
+        0.0,
+        45.07
+      ],
+      "cad_size_mm": [
+        86.0,
+        96.0,
+        18.7
+      ],
+      "print_dims_mm": [
+        86.0,
+        96.0,
+        18.7
+      ],
+      "stl_sha256": "db506a65868d59f6d6d55d6cf75b2c7bfebea9f5129f528fa98a49a1419529d2",
+      "status": "sliced",
+      "each_model_g": 8.744,
+      "each_support_g": 9.752,
+      "total_model_g": 8.744,
+      "total_support_g": 9.752,
+      "print_time_s": 19725.4,
+      "gcode_sha256": "338abad937ccbc20a0fd4b464328bc3b4349b2684fe299b73fc756b787bc4a0d"
+    },
+    {
+      "id": "hatch_battery",
+      "label": "R22 Removable Flat Battery Hatch (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "hatch",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        251.86,
+        -0.0,
+        43.18
+      ],
+      "cad_size_mm": [
+        238.0,
+        150.0,
+        27.3
+      ],
+      "print_dims_mm": [
+        238.0,
+        150.0,
+        27.2
+      ],
+      "stl_sha256": "05c1cf7bfcb0a684237d2472cbfa14f1045a6d3345a3a19e6c55b6d26bcefb70",
+      "status": "sliced",
+      "each_model_g": 39.676,
+      "each_support_g": 49.89,
+      "total_model_g": 39.676,
+      "total_support_g": 49.89,
+      "print_time_s": 94875.0,
+      "gcode_sha256": "4a66ff11575bc33a5bb452a630f3f949c13025c7cf916d5354fa3debc54232fc"
+    },
+    {
+      "id": "hatch_aft",
+      "label": "R22 Aft Avionics Service Hatch (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "hatch",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        426.53,
+        -0.0,
+        20.92
+      ],
+      "cad_size_mm": [
+        100.0,
+        96.0,
+        19.8
+      ],
+      "print_dims_mm": [
+        100.0,
+        96.0,
+        19.8
+      ],
+      "stl_sha256": "2eb60df29d34949ae5870167e7c43cb459ddbfa8343e8df0b403fbcd0814c99e",
+      "status": "sliced",
+      "each_model_g": 8.127,
+      "each_support_g": 11.579,
+      "total_model_g": 8.127,
+      "total_support_g": 11.579,
+      "print_time_s": 21324.4,
+      "gcode_sha256": "fcce5f5aee0a64b69c675df000320bd1f8b40732bc120fac645b07a3e2c71503"
+    },
+    {
+      "id": "bulkhead_f1",
+      "label": "R22 Nose F1 Bulkhead (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        51.01,
+        -0.0,
+        1.16
+      ],
+      "cad_size_mm": [
+        2.4,
+        204.4,
+        71.9
+      ],
+      "print_dims_mm": [
+        72.0,
+        204.4,
+        2.4
+      ],
+      "stl_sha256": "cf3e217460caee568f9cd6dd6c1e9b20742fe4f3a2c2432b1cf99048315e63ab",
+      "status": "sliced",
+      "each_model_g": 11.338,
+      "each_support_g": 0.0,
+      "total_model_g": 11.338,
+      "total_support_g": 0.0,
+      "print_time_s": 3919.5,
+      "gcode_sha256": "fe7374e55438d29692a1275406b480240279bb526df38275f3896884c3677797"
+    },
+    {
+      "id": "bulkhead_f2",
+      "label": "R22 Forward Battery Bulkhead (PA6-CF)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        138.99,
+        0.16,
+        2.1
+      ],
+      "cad_size_mm": [
+        2.4,
+        280.0,
+        95.3
+      ],
+      "print_dims_mm": [
+        95.3,
+        280.0,
+        2.4
+      ],
+      "stl_sha256": "9d57653fa1cbf8fdd11c2d7fd3306c8ac48d45870d4e70a34c3803d0a19e4460",
+      "status": "sliced",
+      "each_model_g": 57.097,
+      "each_support_g": 0.0,
+      "total_model_g": 57.097,
+      "total_support_g": 0.0,
+      "print_time_s": 14230.8,
+      "gcode_sha256": "81cb501a52ef5171d11f216d74d2ba26a84c6b2c3fc4a9f1cccfb4ea11896384"
+    },
+    {
+      "id": "bulkhead_f3",
+      "label": "R22 Aft Battery Bulkhead (PA6-CF)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        378.99,
+        0.02,
+        -3.21
+      ],
+      "cad_size_mm": [
+        2.4,
+        280.0,
+        64.8
+      ],
+      "print_dims_mm": [
+        64.9,
+        280.0,
+        2.4
+      ],
+      "stl_sha256": "69d91ac53816a521c524d248df65c81b714b961b3f0619d8e51175ea2bcd053d",
+      "status": "sliced",
+      "each_model_g": 36.504,
+      "each_support_g": 0.0,
+      "total_model_g": 36.504,
+      "total_support_g": 0.0,
+      "print_time_s": 9321.6,
+      "gcode_sha256": "d592d89fa53466576e0352ae0de71f9d73bdd39da6794adc3462fec84a7e80a1"
+    },
+    {
+      "id": "bulkhead_f4",
+      "label": "R22 Tailcone F4 Bulkhead (LW-ASA)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        486.0,
+        -0.01,
+        -5.04
+      ],
+      "cad_size_mm": [
+        2.4,
+        231.5,
+        32.7
+      ],
+      "print_dims_mm": [
+        32.7,
+        231.5,
+        2.4
+      ],
+      "stl_sha256": "f86a56836d68d50218216ad045174bacd6953aa093c028f5796874bb4572d3b3",
+      "status": "sliced",
+      "each_model_g": 5.385,
+      "each_support_g": 0.0,
+      "total_model_g": 5.385,
+      "total_support_g": 0.0,
+      "print_time_s": 2263.5,
+      "gcode_sha256": "22c3a9e77c4ba39c536adb9e2705f11abc097298a3d8d109ebd18e4c0a912925"
+    },
+    {
+      "id": "fpv_carrier",
+      "label": "R26 FPV Carrier Deck (PA6-CF)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        88.84,
+        -0.0,
+        -15.2
+      ],
+      "cad_size_mm": [
+        90.0,
+        64.0,
+        2.4
+      ],
+      "print_dims_mm": [
+        90.0,
+        64.0,
+        2.4
+      ],
+      "stl_sha256": "7cf374e345ac9a9babb24a988aee99b622315ebd1cd2ff7be03af35fd8112cde",
+      "status": "sliced",
+      "each_model_g": 15.336,
+      "each_support_g": 0.0,
+      "total_model_g": 15.336,
+      "total_support_g": 0.0,
+      "print_time_s": 4019.3,
+      "gcode_sha256": "80d3bb3f9a21ac94aae04ba914b0a3f94bcbc80a728bd1be935f85bbe6269970"
+    },
+    {
+      "id": "bat_rail",
+      "label": "PA6-CF Battery Slide Rail (x2)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        256.0,
+        75.4,
+        -20.6
+      ],
+      "cad_size_mm": [
+        228.0,
+        5.4,
+        7.2
+      ],
+      "print_dims_mm": [
+        228.0,
+        5.4,
+        7.2
+      ],
+      "stl_sha256": "68ca6e81544a0f28ee4ca24f46c46e8ee27ca84018cbfa7b0b8033977fae9b17",
+      "status": "sliced",
+      "each_model_g": 10.12,
+      "each_support_g": 0.0,
+      "total_model_g": 20.24,
+      "total_support_g": 0.0,
+      "print_time_s": 2299.1,
+      "gcode_sha256": "8cc27cab3260224c1b57f28585c8877ff794790a8a019013b8d7859a2bbbeb15"
+    },
+    {
+      "id": "avionics_tray",
+      "label": "PA6-CF Avionics Tray",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        416.0,
+        0.0,
+        -13.55
+      ],
+      "cad_size_mm": [
+        52.0,
+        37.0,
+        1.9
+      ],
+      "print_dims_mm": [
+        52.0,
+        37.0,
+        1.9
+      ],
+      "stl_sha256": "de3876526943237d382de91e350837d6686f74d05ce27e710098c2320ee118b4",
+      "status": "sliced",
+      "each_model_g": 4.044,
+      "each_support_g": 0.0,
+      "total_model_g": 4.044,
+      "total_support_g": 0.0,
+      "print_time_s": 1053.6,
+      "gcode_sha256": "538992545b8036c73dfa33c4b98acf6560ee791ff084b85b63813bba271a380f"
+    },
+    {
+      "id": "ppscf_u_bridge_up",
+      "label": "PPS-CF Upper Carry-Through U-Bridge",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        215.98,
+        -0.0,
+        21.37
+      ],
+      "cad_size_mm": [
+        20.0,
+        284.0,
+        29.1
+      ],
+      "print_dims_mm": [
+        284.0,
+        20.0,
+        29.1
+      ],
+      "stl_sha256": "588910b4d52f6cde0f5d4b71053957acf2d46a8badf18433e164b4c49fc7d17c",
+      "status": "sliced",
+      "each_model_g": 46.752,
+      "each_support_g": 0.0,
+      "total_model_g": 46.752,
+      "total_support_g": 0.0,
+      "print_time_s": 11923.0,
+      "gcode_sha256": "9f440237fe5227342323891a86a75c1bf61e89511ee46a8e475631c62969496d"
+    },
+    {
+      "id": "ppscf_u_bridge_lo",
+      "label": "PPS-CF Lower Carry-Through U-Bridge",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 1,
+      "symmetric": false,
+      "cad_cg_mm": [
+        216.0,
+        -0.0,
+        -25.01
+      ],
+      "cad_size_mm": [
+        20.0,
+        234.2,
+        29.1
+      ],
+      "print_dims_mm": [
+        234.2,
+        20.0,
+        29.1
+      ],
+      "stl_sha256": "71670f999f023395bec56cd368a341ba4b810888b4e2e2a67f66beea21ad5186",
+      "status": "sliced",
+      "each_model_g": 40.827,
+      "each_support_g": 0.0,
+      "total_model_g": 40.827,
+      "total_support_g": 0.0,
+      "print_time_s": 10420.2,
+      "gcode_sha256": "057fbede38b46ef387c32c5ea1a582ed7f949a1b0048d346d9ef7d57dd4e159d"
+    },
+    {
+      "id": "starboard_ppscf_inboard_ibeam_spar_sec_1",
+      "label": "PPS-CF Inboard I-Beam Spar Sec 1 (x2)",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        242.48,
+        208.67,
+        2.88
+      ],
+      "cad_size_mm": [
+        123.6,
+        293.0,
+        47.8
+      ],
+      "print_dims_mm": [
+        232.1,
+        229.8,
+        47.8
+      ],
+      "stl_sha256": "4d1abbb7e0f9cc3d55cde3ed24778e486c527393b3d9086917d34b3fbccaa7ef",
+      "status": "sliced",
+      "each_model_g": 74.996,
+      "each_support_g": 0.0,
+      "total_model_g": 149.992,
+      "total_support_g": 0.0,
+      "print_time_s": 17321.5,
+      "gcode_sha256": "1007287371e36c377435791c3d0d4fe4453966b08dc1640a1e8a270d11b5efdd"
+    },
+    {
+      "id": "starboard_ppscf_mid_ibeam_spar_sec_2",
+      "label": "PPS-CF Mid I-Beam Spar Sec 2 (x2)",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        354.77,
+        500.39,
+        8.81
+      ],
+      "cad_size_mm": [
+        133.2,
+        352.0,
+        24.8
+      ],
+      "print_dims_mm": [
+        264.9,
+        273.7,
+        24.8
+      ],
+      "stl_sha256": "fb4e53e36cad8ab602ba11c6b296ccb2eb2c5b2c8e855a6bb24e3514ced83309",
+      "status": "sliced",
+      "each_model_g": 47.654,
+      "each_support_g": 0.0,
+      "total_model_g": 95.307,
+      "total_support_g": 0.0,
+      "print_time_s": 11498.4,
+      "gcode_sha256": "2ac1d4ddfc8b170ef48aad2cd729f86eeda6abebc98cc0c3bf71f74727cd1edf"
+    },
+    {
+      "id": "starboard_ppscf_outer_ibeam_spar_sec_3",
+      "label": "PPS-CF Outer I-Beam Spar Sec 3 (x2)",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        463.58,
+        789.87,
+        18.35
+      ],
+      "cad_size_mm": [
+        116.6,
+        300.0,
+        18.8
+      ],
+      "print_dims_mm": [
+        228.5,
+        233.1,
+        18.8
+      ],
+      "stl_sha256": "431f9b9bc5bdf50c46550b23073a8062604bfee3de7fce309e18fc893418445d",
+      "status": "sliced",
+      "each_model_g": 21.81,
+      "each_support_g": 0.0,
+      "total_model_g": 43.619,
+      "total_support_g": 0.0,
+      "print_time_s": 5648.2,
+      "gcode_sha256": "e65df6026f2ab71536b68e3d8263a166d72ca8e805d83ce10c234b2570beda6e"
+    },
+    {
+      "id": "ppscf_fin_spar",
+      "label": "PPS-CF Swept Vertical Fin Core Spar (x2)",
+      "material": "pps-cf",
+      "profile": "solid_ppscf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        427.59,
+        375.0,
+        -0.0
+      ],
+      "cad_size_mm": [
+        162.4,
+        4.4,
+        236.0
+      ],
+      "print_dims_mm": [
+        162.4,
+        236.0,
+        4.4
+      ],
+      "stl_sha256": "aa3f144313ab02b1dcdd8589bd3a375f8f7536e5ec14cbae5f13548a07736820",
+      "status": "sliced",
+      "each_model_g": 28.468,
+      "each_support_g": 0.0,
+      "total_model_g": 56.935,
+      "total_support_g": 0.0,
+      "print_time_s": 6750.9,
+      "gcode_sha256": "eae134247db5219db151b3925563a82ab26d83326e5777667f7d2e30d9b9111e"
+    },
+    {
+      "id": "wing_inb_s1",
+      "label": "Inboard Swept Wing Shell Sec 1 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        283.42,
+        212.73,
+        1.93
+      ],
+      "cad_size_mm": [
+        353.3,
+        213.6,
+        50.1
+      ],
+      "print_dims_mm": [
+        251.4,
+        253.4,
+        213.6
+      ],
+      "stl_sha256": "c8c8929b79d10bf28d699b0b7f984ecac00c997eb7f6c05c74496a150ea6267e",
+      "status": "sliced",
+      "each_model_g": 49.424,
+      "each_support_g": 0.0,
+      "total_model_g": 98.848,
+      "total_support_g": 0.0,
+      "print_time_s": 11585.1,
+      "gcode_sha256": "0ddee2023a4b0fefc5ae67b956eb8a840cf626bcb011f70a79bf2ee4721e771e"
+    },
+    {
+      "id": "wing_mid_s1",
+      "label": "Mid Swept Wing Shell Sec 1 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        367.53,
+        477.61,
+        7.72
+      ],
+      "cad_size_mm": [
+        173.7,
+        151.5,
+        22.9
+      ],
+      "print_dims_mm": [
+        173.7,
+        22.8,
+        151.5
+      ],
+      "stl_sha256": "75cfa0afdf2b5248c4b6a20a76250f7e735c5446c002c8cb1e571a9d0af5df4a",
+      "status": "sliced",
+      "each_model_g": 18.992,
+      "each_support_g": 0.0,
+      "total_model_g": 37.985,
+      "total_support_g": 0.0,
+      "print_time_s": 6222.8,
+      "gcode_sha256": "76aba6ffc4001d596ac572b5691469a51a5d64e17de80ab99e830f34e3364230"
+    },
+    {
+      "id": "wing_mid_s2",
+      "label": "Mid Swept Wing Shell Sec 2 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        412.69,
+        627.83,
+        12.74
+      ],
+      "cad_size_mm": [
+        193.1,
+        152.5,
+        19.9
+      ],
+      "print_dims_mm": [
+        193.1,
+        19.9,
+        152.5
+      ],
+      "stl_sha256": "7c9a5dae80ee3bba9184b2c388af03c5a01d7d6ef9377f87ca9c3d30fcb34909",
+      "status": "sliced",
+      "each_model_g": 12.918,
+      "each_support_g": 0.0,
+      "total_model_g": 25.835,
+      "total_support_g": 0.0,
+      "print_time_s": 5602.4,
+      "gcode_sha256": "72ab13c604decdba7296af8fd5454af5cb6a1df87c9ac927869b31f9b5cc7cb0"
+    },
+    {
+      "id": "wing_out_s1",
+      "label": "Outer Swept Wing Shell Sec 1 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        468.42,
+        770.14,
+        17.79
+      ],
+      "cad_size_mm": [
+        170.3,
+        152.0,
+        17.2
+      ],
+      "print_dims_mm": [
+        170.3,
+        17.2,
+        152.0
+      ],
+      "stl_sha256": "7c7a13dd7d5194d4146703bed07516f6bb6b14ea594d6c60975c86c0bdaf24fe",
+      "status": "sliced",
+      "each_model_g": 15.797,
+      "each_support_g": 0.0,
+      "total_model_g": 31.595,
+      "total_support_g": 0.0,
+      "print_time_s": 8793.1,
+      "gcode_sha256": "67bd00222965ddac03c30bab0bb5c2f53eb0cf2a9d7cf2287a718d6ea01c65bc"
+    },
+    {
+      "id": "wing_out_s2",
+      "label": "Outer Swept Wing Shell Sec 2 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        524.42,
+        926.7,
+        24.35
+      ],
+      "cad_size_mm": [
+        144.2,
+        152.1,
+        25.5
+      ],
+      "print_dims_mm": [
+        144.2,
+        25.5,
+        152.1
+      ],
+      "stl_sha256": "e9603752c2de3700b4b31743a6b63248adbd67a62c1bbbe56b18332a05463760",
+      "status": "sliced",
+      "each_model_g": 13.425,
+      "each_support_g": 0.0,
+      "total_model_g": 26.849,
+      "total_support_g": 0.0,
+      "print_time_s": 7593.9,
+      "gcode_sha256": "9722621ff714f28571c0cbb8d83c821047c6b587708b12e4371e613774942dde"
+    },
+    {
+      "id": "sharklet_tip",
+      "label": "Upturned TPU 95A Sharklet Wingtip (x2)",
+      "material": "tpu-95a",
+      "profile": "tpu_foot",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        564.17,
+        1023.05,
+        53.85
+      ],
+      "cad_size_mm": [
+        82.4,
+        45.0,
+        70.3
+      ],
+      "print_dims_mm": [
+        82.4,
+        70.3,
+        45.0
+      ],
+      "stl_sha256": "6bee0b9c64d49a0ff6b48b02db28c955e82de367690acc0bfc238e201ab6c64e",
+      "status": "sliced",
+      "each_model_g": 9.924,
+      "each_support_g": 0.0,
+      "total_model_g": 19.848,
+      "total_support_g": 0.0,
+      "print_time_s": 2921.2,
+      "gcode_sha256": "dd60572764c269b41586bbe4dba1558bfaf7e9a48d1b88192a0df1d9bfbe2465"
+    },
+    {
+      "id": "nacelle_fwd",
+      "label": "Teardrop Nacelle Fwd (LW-ASA, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        192.91,
+        375.0,
+        -0.0
+      ],
+      "cad_size_mm": [
+        140.0,
+        58.0,
+        58.0
+      ],
+      "print_dims_mm": [
+        58.0,
+        58.0,
+        140.0
+      ],
+      "stl_sha256": "fe316d5a05616ba3b4f12a940025a0096187b176c6c3373f9da93fe14d77e9bf",
+      "status": "sliced",
+      "each_model_g": 13.167,
+      "each_support_g": 0.0,
+      "total_model_g": 26.334,
+      "total_support_g": 0.0,
+      "print_time_s": 4433.3,
+      "gcode_sha256": "38114345ca956960988c69c99c4f73b8195f6ba47ba40b014361bba31d4ec375"
+    },
+    {
+      "id": "nacelle_aft",
+      "label": "Teardrop Nacelle Aft (LW-ASA, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        331.72,
+        375.18,
+        -0.18
+      ],
+      "cad_size_mm": [
+        140.0,
+        56.0,
+        55.9
+      ],
+      "print_dims_mm": [
+        55.9,
+        56.0,
+        140.0
+      ],
+      "stl_sha256": "dbfee828e16f5a407ff70cf263dc09aff8f3f5585da39ea2c07e36f6c80f35bb",
+      "status": "sliced",
+      "each_model_g": 6.693,
+      "each_support_g": 0.0,
+      "total_model_g": 13.385,
+      "total_support_g": 0.0,
+      "print_time_s": 3945.6,
+      "gcode_sha256": "344fb9b88ebd922aafec9234124b74a178d37cdd9303096fa1878ab56ac392bb"
+    },
+    {
+      "id": "motor_firewall",
+      "label": "PA6-CF Motor Firewall Mount (x2)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        170.75,
+        375.0,
+        -0.0
+      ],
+      "cad_size_mm": [
+        5.5,
+        52.4,
+        52.4
+      ],
+      "print_dims_mm": [
+        52.4,
+        52.4,
+        5.5
+      ],
+      "stl_sha256": "0a197836712f421d478b36f6233a8d7dda4d7e112c900ccb3c16ba0c6dee5b43",
+      "status": "sliced",
+      "each_model_g": 11.004,
+      "each_support_g": 0.0,
+      "total_model_g": 22.008,
+      "total_support_g": 0.0,
+      "print_time_s": 3333.9,
+      "gcode_sha256": "672d19049f35cdfab5bedffd49441c014027386fb024a7152fb305f879337b3f"
+    },
+    {
+      "id": "vfin_up",
+      "label": "Swept Vertical Fin Upper Half (LW-ASA, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        422.16,
+        374.89,
+        66.29
+      ],
+      "cad_size_mm": [
+        317.7,
+        32.0,
+        126.0
+      ],
+      "print_dims_mm": [
+        317.7,
+        32.0,
+        126.0
+      ],
+      "stl_sha256": "abf624999884e50818b2bae253571b7cfa42cbb1cb739c9ab13c6185f32f94a8",
+      "status": "sliced",
+      "each_model_g": 25.167,
+      "each_support_g": 0.0,
+      "total_model_g": 50.334,
+      "total_support_g": 0.0,
+      "print_time_s": 7021.1,
+      "gcode_sha256": "8166184b83e0c79a885258e361513df4b413aac3ac7d748a89e025d65f19785e"
+    },
+    {
+      "id": "vfin_lo",
+      "label": "Swept Vertical Fin Lower Half (LW-ASA, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        430.96,
+        374.94,
+        -69.58
+      ],
+      "cad_size_mm": [
+        316.4,
+        32.0,
+        126.0
+      ],
+      "print_dims_mm": [
+        316.4,
+        32.0,
+        126.0
+      ],
+      "stl_sha256": "eae65e436b102167cea3e04a0522100b5b50d19856f531a06db132c91c3ef64a",
+      "status": "sliced",
+      "each_model_g": 26.06,
+      "each_support_g": 0.0,
+      "total_model_g": 52.12,
+      "total_support_g": 0.0,
+      "print_time_s": 6620.1,
+      "gcode_sha256": "85af480dc8a7edadb6667508d0198b96c7f53af3246cf2b4eea2a3b48ea99f32"
+    },
+    {
+      "id": "tpu_foot",
+      "label": "Sculpted TPU 95A Landing Foot (x4)",
+      "material": "tpu-95a",
+      "profile": "tpu_foot",
+      "qty": 4,
+      "symmetric": true,
+      "cad_cg_mm": [
+        541.21,
+        375.0,
+        124.0
+      ],
+      "cad_size_mm": [
+        30.0,
+        18.4,
+        18.4
+      ],
+      "print_dims_mm": [
+        18.4,
+        18.4,
+        30.0
+      ],
+      "stl_sha256": "8242f1e71ddc2bb0ee8f1f82eb139d9a0dee27074059e1d33d28df9a7f1554c4",
+      "status": "sliced",
+      "each_model_g": 4.603,
+      "each_support_g": 0.0,
+      "total_model_g": 18.413,
+      "total_support_g": 0.0,
+      "print_time_s": 1751.4,
+      "gcode_sha256": "c9bb3486e6fe186c99deb65097a272113b7320b69de98df989df3e6efb8291ef"
+    },
+    {
+      "id": "wing_rib_1",
+      "label": "Wing Rib 1 (PA6-CF, x2)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        289.42,
+        210.0,
+        1.49
+      ],
+      "cad_size_mm": [
+        77.3,
+        2.0,
+        29.5
+      ],
+      "print_dims_mm": [
+        77.3,
+        29.5,
+        2.0
+      ],
+      "stl_sha256": "31d9e11664b7492bb55e347aa7a4c20e74a37d817a509c784668c7dce64a39ab",
+      "status": "sliced",
+      "each_model_g": 4.558,
+      "each_support_g": 0.0,
+      "total_model_g": 9.117,
+      "total_support_g": 0.0,
+      "print_time_s": 1206.2,
+      "gcode_sha256": "6d4fbb4dbebb93d439b689cd4a6d95658e83a72e8f041245b4dc0fc7aee5b8d9"
+    },
+    {
+      "id": "wing_rib_2",
+      "label": "Wing Rib 2 (PA6-CF, x2)",
+      "material": "pa6-cf",
+      "profile": "solid_pa6cf",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        317.27,
+        295.0,
+        2.69
+      ],
+      "cad_size_mm": [
+        66.8,
+        2.0,
+        20.8
+      ],
+      "print_dims_mm": [
+        66.8,
+        20.8,
+        2.0
+      ],
+      "stl_sha256": "66c549d0db91825da75154794bd2c28758590ba5d558d21cb3b42f1b0d9dcadb",
+      "status": "sliced",
+      "each_model_g": 2.696,
+      "each_support_g": 0.0,
+      "total_model_g": 5.393,
+      "total_support_g": 0.0,
+      "print_time_s": 747.1,
+      "gcode_sha256": "6df90bdf9055d0a2365d41e6d0ba86f97905cca1a89736fb47513dc6003708a2"
+    },
+    {
+      "id": "wing_rib_3",
+      "label": "Wing Rib 3 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        373.14,
+        465.0,
+        7.03
+      ],
+      "cad_size_mm": [
+        48.1,
+        2.0,
+        15.0
+      ],
+      "print_dims_mm": [
+        48.1,
+        15.0,
+        2.0
+      ],
+      "stl_sha256": "c6bb8f325a81a05ea0c7bc7e8cc7f0c3a9b3bfb67d9752ed84578efcfeb7ca2c",
+      "status": "sliced",
+      "each_model_g": 0.651,
+      "each_support_g": 0.0,
+      "total_model_g": 1.301,
+      "total_support_g": 0.0,
+      "print_time_s": 339.7,
+      "gcode_sha256": "1a929c3767f549e8852fb7b30b5ca80e6baa753c66ef235f66ba71004dcad964"
+    },
+    {
+      "id": "wing_rib_4",
+      "label": "Wing Rib 4 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        410.35,
+        580.0,
+        11.17
+      ],
+      "cad_size_mm": [
+        36.7,
+        2.0,
+        12.6
+      ],
+      "print_dims_mm": [
+        36.7,
+        12.6,
+        2.0
+      ],
+      "stl_sha256": "a66bbe4a03626cbc00f9e8e465db339974d820b197518e1da36c4c866f3d01bf",
+      "status": "sliced",
+      "each_model_g": 0.43,
+      "each_support_g": 0.0,
+      "total_model_g": 0.861,
+      "total_support_g": 0.0,
+      "print_time_s": 246.0,
+      "gcode_sha256": "ec7cb19f5849a365598077c1ad15f7fcef1ce712fd21b03bca1d388003122b73"
+    },
+    {
+      "id": "wing_rib_5",
+      "label": "Wing Rib 5 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        477.19,
+        735.0,
+        16.62
+      ],
+      "cad_size_mm": [
+        75.5,
+        2.0,
+        9.7
+      ],
+      "print_dims_mm": [
+        75.5,
+        9.7,
+        2.0
+      ],
+      "stl_sha256": "8de6aa306845c782ab8591508ea58886738c0a77f37ffc4cf15f99fe8df52a5c",
+      "status": "sliced",
+      "each_model_g": 0.462,
+      "each_support_g": 0.0,
+      "total_model_g": 0.925,
+      "total_support_g": 0.0,
+      "print_time_s": 286.2,
+      "gcode_sha256": "a40bc0caed84ab902a74b938431abfc1c69b5336bb1fb1c2dfc5785682e2ff2f"
+    },
+    {
+      "id": "wing_rib_6",
+      "label": "Wing Rib 6 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "rib",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        518.33,
+        860.0,
+        20.88
+      ],
+      "cad_size_mm": [
+        64.3,
+        2.0,
+        7.5
+      ],
+      "print_dims_mm": [
+        64.3,
+        7.5,
+        2.0
+      ],
+      "stl_sha256": "5493963eaf7aa19e757a127ec56fdd595ea32ec103afce472bbce2e2fee9e50b",
+      "status": "sliced",
+      "each_model_g": 0.308,
+      "each_support_g": 0.0,
+      "total_model_g": 0.616,
+      "total_support_g": 0.0,
+      "print_time_s": 215.5,
+      "gcode_sha256": "bc7659732f4ac5838bcf737606182a127d6d52fd2e966c60513c8994de294fe5"
+    },
+    {
+      "id": "elevon_inb_s1",
+      "label": "Inboard Swept Elevon Sec 1 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        371.17,
+        239.8,
+        0.28
+      ],
+      "cad_size_mm": [
+        104.9,
+        174.4,
+        27.5
+      ],
+      "print_dims_mm": [
+        104.9,
+        27.5,
+        174.4
+      ],
+      "stl_sha256": "44297edc589d6e28d92ca7d10b768ee6094b60d0d304bf18529b3ff732d32a93",
+      "status": "sliced",
+      "each_model_g": 7.061,
+      "each_support_g": 0.0,
+      "total_model_g": 14.122,
+      "total_support_g": 0.0,
+      "print_time_s": 4884.4,
+      "gcode_sha256": "9aed288657bdba2cf55cf045a2f6a9380dc5709ae70a22a29769b7fa0af266e2"
+    },
+    {
+      "id": "elevon_outb_s1",
+      "label": "Outboard Swept Elevon Sec 1 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        422.09,
+        469.79,
+        6.71
+      ],
+      "cad_size_mm": [
+        87.7,
+        142.7,
+        15.5
+      ],
+      "print_dims_mm": [
+        87.7,
+        15.5,
+        142.7
+      ],
+      "stl_sha256": "a9e9090ce16e7a4190674c5b39d04b0dd0f00d1bdae4882ddcd8f10d3e2a11d8",
+      "status": "sliced",
+      "each_model_g": 3.904,
+      "each_support_g": 0.0,
+      "total_model_g": 7.807,
+      "total_support_g": 0.0,
+      "print_time_s": 3908.4,
+      "gcode_sha256": "089d78d0e012f4dccf33900c20eea270f5fc9072ece4ec5a0109f8469bde6178"
+    },
+    {
+      "id": "elevon_outb_s2",
+      "label": "Outboard Swept Elevon Sec 2 (ASA-LW, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        461.04,
+        612.28,
+        12.06
+      ],
+      "cad_size_mm": [
+        87.7,
+        142.7,
+        15.1
+      ],
+      "print_dims_mm": [
+        87.7,
+        15.1,
+        142.7
+      ],
+      "stl_sha256": "0069a3042d190988964c7dcf95ac20799774eac5f10c2e950580d5513aca1d54",
+      "status": "sliced",
+      "each_model_g": 4.017,
+      "each_support_g": 0.0,
+      "total_model_g": 8.033,
+      "total_support_g": 0.0,
+      "print_time_s": 3908.2,
+      "gcode_sha256": "8171bb21e59a474709eb79b0dcf9c85ed13ae4d632b87f52d64a205f27610259"
+    },
+    {
+      "id": "rudder",
+      "label": "Swept Rudder Skin (LW-ASA, x2)",
+      "material": "asa-lw",
+      "profile": "shell",
+      "qty": 2,
+      "symmetric": true,
+      "cad_cg_mm": [
+        525.01,
+        375.0,
+        0.0
+      ],
+      "cad_size_mm": [
+        58.7,
+        12.2,
+        168.0
+      ],
+      "print_dims_mm": [
+        58.7,
+        12.2,
+        168.0
+      ],
+      "stl_sha256": "a4a6196b06b5291a08c5636133636371e057f03f38a6f89beee4035295dd21d9",
+      "status": "sliced",
+      "each_model_g": 5.434,
+      "each_support_g": 0.0,
+      "total_model_g": 10.867,
+      "total_support_g": 0.0,
+      "print_time_s": 4626.7,
+      "gcode_sha256": "6b5b2823ba029cef45f947f4882069314e5dc1f5488901b17a740d17fc18e6f4"
+    }
+  ],
+  "oemHardware": [
+    {
+      "label": "10S4P Molicel M65A Pack (40 cells + holders/nickel/BMS/straps)",
+      "total_g": 3210.0,
+      "cad_cg_mm": [
+        256.0,
+        0.0,
+        -2.2
+      ],
+      "size_mm": [
+        220.0,
+        142.0,
+        44.0
+      ]
+    },
+    {
+      "label": "2x Scorpion HKIV-4025 KV520 Motors",
+      "total_g": 694.0,
+      "cad_cg_mm": [
+        148.0,
+        375.0,
+        0.0
+      ],
+      "size_mm": [
+        38.0,
+        44.0,
+        44.0
+      ],
+      "symmetric_pair": true
+    },
+    {
+      "label": "2x Castle Edge Lite HV 40A ESCs",
+      "total_g": 112.0,
+      "cad_cg_mm": [
+        213.0,
+        375.0,
+        0.0
+      ],
+      "size_mm": [
+        62.0,
+        30.0,
+        14.0
+      ],
+      "symmetric_pair": true
+    },
+    {
+      "label": "2x APC 13x10E Propellers + Spinners",
+      "total_g": 68.0,
+      "cad_cg_mm": [
+        112.0,
+        375.0,
+        0.0
+      ],
+      "size_mm": [
+        14.0,
+        330.2,
+        28.0
+      ],
+      "symmetric_pair": true
+    },
+    {
+      "label": "Nose O4 Digital FPV + MS4525DO Pitot Airspeed",
+      "total_g": 60.0,
+      "cad_cg_mm": [
+        89.0,
+        0.0,
+        -4.0
+      ],
+      "size_mm": [
+        82.0,
+        52.0,
+        28.0
+      ]
+    },
+    {
+      "label": "Aft 3-Tier Avionics Stack (FC + Dual IMU + RX + HV BEC)",
+      "total_g": 105.0,
+      "cad_cg_mm": [
+        416.0,
+        0.0,
+        -2.5
+      ],
+      "size_mm": [
+        46.0,
+        36.0,
+        20.0
+      ]
+    },
+    {
+      "label": "4x HV Metal-Gear Servos + R26 Coaxial Shafts & 4-Bar Linkages",
+      "total_g": 110.0,
+      "cad_cg_mm": [
+        383.0,
+        375.0,
+        15.0
+      ],
+      "size_mm": [
+        80.0,
+        90.0,
+        45.0
+      ],
+      "symmetric_pair": true
+    },
+    {
+      "label": "HV Power Trunks, Signal Looms & Quick Couplers",
+      "total_g": 90.0,
+      "cad_cg_mm": [
+        271.0,
+        225.0,
+        0.0
+      ],
+      "size_mm": [
+        180.0,
+        220.0,
+        15.0
+      ],
+      "symmetric_pair": true
+    },
+    {
+      "label": "Stainless M3 Shear Bolts, Lock Pins, Brass Inserts & Epoxy (62.63g hardware + adhesive)",
+      "total_g": 127.6,
+      "cad_cg_mm": [
+        256.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        260.0,
+        260.0,
+        40.0
+      ]
+    }
+  ],
+  "evidenceType": "Slicer estimates and modeled installed mass. Physical weighing is pending."
+}

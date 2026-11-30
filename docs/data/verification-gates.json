@@ -1,0 +1,32 @@
+{
+  "candidate": "Fly Hawk V05 R38 Peregrine-210 VTOL",
+  "stage": "simulation",
+  "gates": {
+    "aero": {
+      "status": "pending",
+      "notes": "Aerodynamic and cruise results are modeled. High-Reynolds-number polar calibration and glide testing are pending."
+    },
+    "fit": {
+      "status": "pass",
+      "notes": "The source CAD geometry passed the reported digital interference and motion checks. See cad-verification-summary.json."
+    },
+    "cg": {
+      "status": "pending",
+      "notes": "Slicer-derived mass and modeled trim are available. Installed mass, balance and inertia require physical verification."
+    },
+    "vtol": {
+      "status": "pending",
+      "notes": "CFD and 6DOF results are available. Static thrust, temperature and outdoor takeoff and landing still require physical tests."
+    },
+    "fdm": {
+      "status": "pending",
+      "notes": "OrcaSlicer and FEA outputs are available. Physical print weights and structural load tests are pending."
+    }
+  },
+  "openGates": [
+    "aero",
+    "cg",
+    "vtol",
+    "fdm"
+  ]
+}

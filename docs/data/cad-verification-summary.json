@@ -1,0 +1,144 @@
+{
+  "exteriorTris": 127170,
+  "spanM": 2.1,
+  "areaM2": 0.4213,
+  "aspectRatio": 10.47,
+  "macM": 0.2902,
+  "aeroCenterCadX_M": 0.279,
+  "embeddedModelCache": true,
+  "bodyCount": 418,
+  "allClosedBrep": true,
+  "featureErrors": 0,
+  "kinematicDrives12": [
+    {
+      "chain": "Port coaxial elevon",
+      "reqDeg": -20,
+      "surfaceDeg": -20.0,
+      "servoDeg": -20.0
+    },
+    {
+      "chain": "Port coaxial elevon",
+      "reqDeg": 20,
+      "surfaceDeg": 20.0,
+      "servoDeg": 20.0
+    },
+    {
+      "chain": "Port coaxial elevon",
+      "reqDeg": 0,
+      "surfaceDeg": 0.0,
+      "servoDeg": 0.0
+    },
+    {
+      "chain": "Starboard coaxial elevon",
+      "reqDeg": -20,
+      "surfaceDeg": -20.0,
+      "servoDeg": -20.0
+    },
+    {
+      "chain": "Starboard coaxial elevon",
+      "reqDeg": 20,
+      "surfaceDeg": 20.0,
+      "servoDeg": 20.0
+    },
+    {
+      "chain": "Starboard coaxial elevon",
+      "reqDeg": 0,
+      "surfaceDeg": 0.0,
+      "servoDeg": -0.0
+    },
+    {
+      "chain": "Port rudder",
+      "reqDeg": -20,
+      "surfaceDeg": -20.0,
+      "servoDeg": -20.0
+    },
+    {
+      "chain": "Port rudder",
+      "reqDeg": 20,
+      "surfaceDeg": 20.0,
+      "servoDeg": 20.0
+    },
+    {
+      "chain": "Port rudder",
+      "reqDeg": 0,
+      "surfaceDeg": 0.0,
+      "servoDeg": -0.0
+    },
+    {
+      "chain": "Starboard rudder",
+      "reqDeg": -20,
+      "surfaceDeg": -20.0,
+      "servoDeg": -20.0
+    },
+    {
+      "chain": "Starboard rudder",
+      "reqDeg": 20,
+      "surfaceDeg": 20.0,
+      "servoDeg": 20.0
+    },
+    {
+      "chain": "Starboard rudder",
+      "reqDeg": 0,
+      "surfaceDeg": 0.0,
+      "servoDeg": 0.0
+    }
+  ],
+  "brepPairsChecked": 778,
+  "overlapsOver0p05mm3": [],
+  "wireProbes": 3869,
+  "wireOmlHits": [],
+  "motionSweepDeg20": [
+    {
+      "deg": -20,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": -15,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": -10,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": 0,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": 10,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": 15,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    },
+    {
+      "deg": 20,
+      "inb": 0.0,
+      "outb": 0.0,
+      "shaft": 0.0,
+      "rud": 0.0
+    }
+  ],
+  "sourceCadSha256": "b1f52f9d2b62724916602e904aa6b163620c1beb2f5fd24ffe197c5713dd1315",
+  "sourceExteriorSha256": "f8d618d0ca91d996c55c394ceca098353941b17f1f6f4c11b983663b41960f73",
+  "evidenceType": "geometric verification of the source assembly"
+}
